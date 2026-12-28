@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "atlas-sdk",
+      "version": "1.0.0",
+      "source": "git+https://github.com/jay-jasper/atlas-sdk",
+      "commit": "30496e11c4ef332f3d7da9bb1202f4d88565abb0",
+      "dir": "github.com/jay-jasper/atlas-sdk/1.0.0",
+      "exports": {
+        "atlas-sdk": "src/index.tsx"
+      }
+    }
+  ]
+}
