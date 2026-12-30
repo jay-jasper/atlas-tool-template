@@ -14,7 +14,7 @@
   "dependencies": {
     "atlas-sdk": {
       "github": "jay-jasper/atlas-sdk",
-      "version": "^1.0"
+      "rev": "main"
     }
   }
 }
